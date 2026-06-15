@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>折維者｜電影籌資互動網站</title>
+    <meta
+      name="description"
+      content="《折維者》科幻電影籌資、觀眾角色文本互動與行銷預算公開網站。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="spacefield" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="折維者首頁">
+        <span class="brand-mark"></span>
+        <span>折維者</span>
+      </a>
+      <nav aria-label="主要導覽">
+        <a href="#funding">籌資</a>
+        <a href="#dialogue">互動</a>
+        <a href="#budget">預算</a>
+        <a href="#campaign">行銷</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">High-Dimensional Sci-Fi Feature Film</p>
+            <h1 id="hero-title">折維者</h1>
+            <p class="logline">
+              人類第一次把能量折成物質，卻發現每一克創造，都會從世界偷走一種可能。
+            </p>
+            <div class="hero-actions" aria-label="主要行動">
+              <a class="button primary" href="#funding">參與籌資</a>
+              <a class="button secondary" href="#dialogue">進入角色訊號</a>
+            </div>
+          </div>
+
+          <aside class="mission-panel" aria-label="即時籌資摘要">
+            <div class="panel-header">
+              <span>Funding Telemetry</span>
+              <strong id="fundingStatus">同步中</strong>
+            </div>
+            <div class="funding-readout">
+              <span id="currentFunds">NT$0</span>
+              <small id="fundingGoal">目標 NT$0</small>
+            </div>
+            <div class="progress-track" aria-label="籌資進度">
+              <span id="fundingBar"></span>
+            </div>
+            <div class="metric-row">
+              <span>達成率 <b id="fundingPercent">0%</b></span>
+              <span>上映推廣 <b id="marketingRatio">0%</b></span>
+            </div>
+          </aside>
+        </div>
+        <div class="fold-core" aria-hidden="true">
+          <div class="core-ring ring-a"></div>
+          <div class="core-ring ring-b"></div>
+          <div class="core-ring ring-c"></div>
+          <div class="core-node"></div>
+        </div>
+      </section>
+
+      <section class="section split" id="dialogue" aria-labelledby="dialogue-title">
+        <div>
+          <p class="eyebrow">Audience Interaction</p>
+          <h2 id="dialogue-title">角色文本互動</h2>
+          <p>
+            觀眾可選擇角色接收來自折維爐的訊號，透過選項推進劇情片段，形成上映前的沉浸式社群素材。
+          </p>
+          <div class="character-tabs" role="tablist" aria-label="選擇角色">
+            <button class="tab active" data-character="lin" type="button">林晏</button>
+            <button class="tab" data-character="shen" type="button">沈知白</button>
+            <button class="tab" data-character="eve" type="button">伊芙</button>
+          </div>
+        </div>
+
+        <div class="terminal" aria-live="polite">
+          <div class="terminal-top">
+            <span id="characterName">林晏</span>
+            <span id="signalState">SIGNAL 07</span>
+          </div>
+          <div class="message-stack" id="messageStack"></div>
+          <div class="choice-grid" id="choiceGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="funding" aria-labelledby="funding-title">
+        <div class="section-heading">
+          <p class="eyebrow">Crowdfunding Module</p>
+          <h2 id="funding-title">籌資計畫</h2>
+          <p>用可公開追蹤的進度、回饋級距與社群互動，將觀眾提前納入電影世界觀。</p>
+        </div>
+        <div class="tier-grid" id="tierGrid"></div>
+      </section>
+
+      <section class="section budget-band" id="budget" aria-labelledby="budget-title">
+        <div class="section-heading">
+          <p class="eyebrow">Marketing Allocation</p>
+          <h2 id="budget-title">行銷預算比例</h2>
+          <p>
+            本網站以總籌資目標作為預算基準，明確拆分電影行銷支出比例，便於提案、募資頁與投資人簡報同步更新。
+          </p>
+        </div>
+        <div class="budget-layout">
+          <div class="budget-dial">
+            <span id="marketingBudget">NT$0</span>
+            <small>行銷總預算</small>
+          </div>
+          <div class="budget-list" id="budgetList"></div>
+        </div>
+      </section>
+
+      <section class="section campaign" id="campaign" aria-labelledby="campaign-title">
+        <div class="section-heading">
+          <p class="eyebrow">Launch Strategy</p>
+          <h2 id="campaign-title">電影行銷整合</h2>
+        </div>
+        <div class="campaign-grid">
+          <article>
+            <span>01</span>
+            <h3>互動前導</h3>
+            <p>以角色訊號、劇情碎片與折維異常事件作為社群連載，帶動預約與分享。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>籌資轉換</h3>
+            <p>以明確目標、限量回饋與透明預算降低支持門檻，讓影迷理解資金用途。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>上映擴散</h3>
+            <p>把支持者名單、角色互動紀錄與預告素材串接成正式上映前的核心聲量。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>《折維者》電影籌資互動網站概念版</span>
+      <a href="#top">回到頂端</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
